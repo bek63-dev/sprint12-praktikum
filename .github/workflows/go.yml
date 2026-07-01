@@ -1,4 +1,4 @@
-name: Go
+name: CI-main-branch
 
 on:
   push:
@@ -42,7 +42,7 @@ jobs:
         go-version: 1.26.4
     - name: Test
       run: go test -race -v ./...
-  
+
   # Задание проверяет код на соответствие стилю и отсутствие логических ошибок
   lint:
     # Задание "lint" зависит от заданий "tests" и "tests-race" и будет выполнено после них
